@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="home">
+  <section class="hero">
+    <h1>Your team's fixtures, always in your calendar</h1>
+    <p>Free auto-updating calendar feeds for {{ team_count }} clubs across Europe's top five leagues. Subscribe once in Apple, Google or Outlook Calendar — new fixtures, cup draws and rescheduled kick-offs sync automatically every 6 hours.</p>
+  </section>
+
+  {% for lg in leagues %}
+  <section class="league-block">
+    <h2><a href="/leagues/{{ lg.slug }}/">{{ lg.name }}</a></h2>
+    <p class="team-links">
+      {% for t in teams_by_league[lg.code] %}<a href="/teams/{{ t.slug }}/">{{ t.short_name }}</a> {% endfor %}
+    </p>
+  </section>
+  {% endfor %}
+
+  <!-- ad-slot:in-content -->
+
+  <section class="how">
+    <h2>How it works</h2>
+    <ol>
+      <li>Open your club's page and tap the button for your calendar app.</li>
+      <li>Your calendar subscribes to the fixture feed — no account, no email, nothing to install.</li>
+      <li>Fixtures update in place: when a match is rescheduled or a new cup round is drawn, your calendar quietly updates itself.</li>
+    </ol>
+    <p>New to calendar subscriptions? Read the <a href="/guides/">step-by-step guides</a>.</p>
+  </section>
+</article>
+{% endblock %}

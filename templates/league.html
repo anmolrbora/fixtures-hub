@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="league-page">
+  <p class="breadcrumb"><a href="/">Home</a> › {{ league.name }}</p>
+  <h1>{{ league.name }} Fixtures Calendars</h1>
+  <p>Free auto-updating calendar feeds for every {{ league.name }} club. Pick your team, subscribe once, and every fixture stays in sync — league, domestic cups and European competitions included.</p>
+
+  <section class="team-grid">
+    <h2>Choose your club</h2>
+    <ul>
+      {% for t in league_teams %}
+      <li><a href="/teams/{{ t.slug }}/">{{ t.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <!-- ad-slot:in-content -->
+
+  {% if upcoming %}
+  <section class="fixtures">
+    <h2>{{ league.name }} — next 7 days</h2>
+    <table>
+      <thead><tr><th>Date</th><th>Match</th><th>Competition</th></tr></thead>
+      <tbody>
+      {% for fx in upcoming %}
+        <tr>
+          <td>{{ fx.date_human }}{% if not fx.time_valid %} <em>TBC</em>{% endif %}</td>
+          <td>{{ fx.home }} vs {{ fx.away }}</td>
+          <td>{{ fx.competition_name }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

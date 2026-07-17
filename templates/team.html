@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block head %}
+{% if jsonld %}<script type="application/ld+json">{{ jsonld | safe }}</script>{% endif %}
+{% endblock %}
+{% block content %}
+<article class="team-page">
+  <p class="breadcrumb"><a href="/">Home</a> › <a href="/leagues/{{ league.slug }}/">{{ league.name }}</a> › {{ team.name }}</p>
+  <h1>{{ team.name }} Fixtures Calendar</h1>
+
+  {% if next_match %}
+  <section class="next-match">
+    <h2>Next match</h2>
+    <p class="fixture-line"><strong>{{ next_match.home }} vs {{ next_match.away }}</strong></p>
+    <p>{{ next_match.date_human }}{% if not next_match.time_valid %} <em>(time to be confirmed)</em>{% endif %} · {{ next_match.competition_name }}{% if next_match.venue %} · {{ next_match.venue }}{% endif %}</p>
+  </section>
+  {% endif %}
+
+  <section class="subscribe">
+    <h2>Add {{ team.short_name }} fixtures to your calendar</h2>
+    <p>Subscribe once and every fixture — including new rounds, cup draws and rescheduled kick-offs — appears in your calendar automatically. The feed updates every 6 hours.</p>
+    <p class="subscribe-buttons">
+      <a class="btn" href="webcal://{{ site_host }}/feeds/{{ team.slug }}.ics" rel="nofollow">&#63743; Apple Calendar</a>
+      <a class="btn" href="https://calendar.google.com/calendar/r?cid={{ ('webcal://' ~ site_host ~ '/feeds/' ~ team.slug ~ '.ics') | urlencode }}" rel="nofollow noopener" target="_blank">Google Calendar</a>
+      <a class="btn" href="https://outlook.live.com/calendar/0/addfromweb?url={{ ('webcal://' ~ site_host ~ '/feeds/' ~ team.slug ~ '.ics') | urlencode }}&amp;name={{ team.name | urlencode }}" rel="nofollow noopener" target="_blank">Outlook</a>
+      <a class="btn btn-secondary" href="/feeds/{{ team.slug }}.ics" download>Download .ics</a>
+    </p>
+    <p class="hint">On a phone? See the guides for <a href="/guides/subscribe-iphone/">iPhone</a> and <a href="/guides/subscribe-android/">Android</a>.</p>
+  </section>
+
+  <!-- ad-slot:in-content -->
+
+  <section class="fixtures">
+    <h2>Upcoming {{ team.name }} fixtures ({{ fixtures | length }})</h2>
+    {% if fixtures %}
+    <table>
+      <thead><tr><th>Date</th><th>Match</th><th>Competition</th><th>Venue</th></tr></thead>
+      <tbody>
+      {% for fx in fixtures %}
+        <tr>
+          <td>{{ fx.date_human }}{% if not fx.time_valid %} <em>TBC</em>{% endif %}</td>
+          <td>{{ fx.home }} vs {{ fx.away }}</td>
+          <td>{{ fx.competition_name }}</td>
+          <td>{{ fx.venue }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    {% else %}
+    <p>No upcoming fixtures are scheduled right now — new fixtures appear here (and in the calendar feed) as soon as they are announced.</p>
+    {% endif %}
+    <p class="hint">All kick-off times shown in UTC; your calendar app converts them to your local time zone automatically when you subscribe.</p>
+  </section>
+
+  <section class="related">
+    <h2>Other {{ league.name }} clubs</h2>
+    <p class="team-links">{% for t in league_teams %}{% if t.slug != team.slug %}<a href="/teams/{{ t.slug }}/">{{ t.short_name }}</a> {% endif %}{% endfor %}</p>
+  </section>
+</article>
+{% endblock %}

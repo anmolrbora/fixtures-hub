@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ meta_description }}">
+<link rel="canonical" href="{{ site_url }}{{ canonical_path }}">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚽</text></svg>">
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="site-header">
+  <nav>
+    <a class="brand" href="/">⚽ {{ site_name }}</a>
+    <div class="nav-links">
+      {% for lg in leagues %}<a href="/leagues/{{ lg.slug }}/">{{ lg.name }}</a>{% endfor %}
+      <a href="/guides/">Guides</a>
+    </div>
+  </nav>
+</header>
+<main>
+{% block content %}{% endblock %}
+</main>
+<!-- ad-slot:footer -->
+<footer class="site-footer">
+  <p>{{ site_name }} — free auto-updating football fixture calendars. Not affiliated with any club or league. Match data via publicly available sources; kick-off times can change — feeds refresh every 6 hours.</p>
+  <p>
+    <a href="/about/">About</a> ·
+    <a href="/contact/">Contact</a> ·
+    <a href="/privacy/">Privacy Policy</a>
+  </p>
+</footer>
+</body>
+</html>

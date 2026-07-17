@@ -1,0 +1,1614 @@
+{
+  "competition_names": {
+    "eng.1": "Premier League",
+    "eng.charity": "Community Shield",
+    "eng.fa": "FA Cup",
+    "eng.league_cup": "Carabao Cup",
+    "esp.1": "La Liga",
+    "esp.copa_del_rey": "Copa del Rey",
+    "esp.super_cup": "Supercopa de España",
+    "fra.1": "Ligue 1",
+    "fra.coupe_de_france": "Coupe de France",
+    "fra.super_cup": "Trophée des Champions",
+    "ger.1": "Bundesliga",
+    "ger.dfb_pokal": "DFB-Pokal",
+    "ger.super_cup": "DFL-Supercup",
+    "ita.1": "Serie A",
+    "ita.coppa_italia": "Coppa Italia",
+    "ita.super_cup": "Supercoppa Italiana",
+    "uefa.champions": "Champions League",
+    "uefa.europa": "Europa League",
+    "uefa.europa.conf": "Conference League",
+    "uefa.super_cup": "UEFA Super Cup"
+  },
+  "leagues": [
+    {
+      "code": "eng.1",
+      "country": "England",
+      "name": "Premier League",
+      "slug": "premier-league"
+    },
+    {
+      "code": "esp.1",
+      "country": "Spain",
+      "name": "La Liga",
+      "slug": "la-liga"
+    },
+    {
+      "code": "ita.1",
+      "country": "Italy",
+      "name": "Serie A",
+      "slug": "serie-a"
+    },
+    {
+      "code": "ger.1",
+      "country": "Germany",
+      "name": "Bundesliga",
+      "slug": "bundesliga"
+    },
+    {
+      "code": "fra.1",
+      "country": "France",
+      "name": "Ligue 1",
+      "slug": "ligue-1"
+    }
+  ],
+  "teams": [
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "598",
+      "league": "ger.1",
+      "name": "1. FC Union Berlin",
+      "short_name": "Union Berlin",
+      "slug": "1-fc-union-berlin"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "103",
+      "league": "ita.1",
+      "name": "AC Milan",
+      "short_name": "Milan",
+      "slug": "ac-milan"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "349",
+      "league": "eng.1",
+      "name": "AFC Bournemouth",
+      "short_name": "Bournemouth",
+      "slug": "afc-bournemouth"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "172",
+      "league": "fra.1",
+      "name": "AJ Auxerre",
+      "short_name": "Auxerre",
+      "slug": "aj-auxerre"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "96",
+      "league": "esp.1",
+      "name": "Alavés",
+      "short_name": "Alavés",
+      "slug": "alaves"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "7868",
+      "league": "fra.1",
+      "name": "Angers",
+      "short_name": "Angers",
+      "slug": "angers"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "359",
+      "league": "eng.1",
+      "name": "Arsenal",
+      "short_name": "Arsenal",
+      "slug": "arsenal"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "174",
+      "league": "fra.1",
+      "name": "AS Monaco",
+      "short_name": "Monaco",
+      "slug": "as-monaco"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "104",
+      "league": "ita.1",
+      "name": "AS Roma",
+      "short_name": "AS Roma",
+      "slug": "as-roma"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "362",
+      "league": "eng.1",
+      "name": "Aston Villa",
+      "short_name": "Aston Villa",
+      "slug": "aston-villa"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "105",
+      "league": "ita.1",
+      "name": "Atalanta",
+      "short_name": "Atalanta",
+      "slug": "atalanta"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "93",
+      "league": "esp.1",
+      "name": "Athletic Club",
+      "short_name": "Athletic",
+      "slug": "athletic-club"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "1068",
+      "league": "esp.1",
+      "name": "Atlético Madrid",
+      "short_name": "Atlético",
+      "slug": "atletico-madrid"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "83",
+      "league": "esp.1",
+      "name": "Barcelona",
+      "short_name": "Barcelona",
+      "slug": "barcelona"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "131",
+      "league": "ger.1",
+      "name": "Bayer Leverkusen",
+      "short_name": "Leverkusen",
+      "slug": "bayer-leverkusen"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "132",
+      "league": "ger.1",
+      "name": "Bayern Munich",
+      "short_name": "Bayern",
+      "slug": "bayern-munich"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "107",
+      "league": "ita.1",
+      "name": "Bologna",
+      "short_name": "Bologna",
+      "slug": "bologna"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "124",
+      "league": "ger.1",
+      "name": "Borussia Dortmund",
+      "short_name": "Dortmund",
+      "slug": "borussia-dortmund"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "268",
+      "league": "ger.1",
+      "name": "Borussia Mönchengladbach",
+      "short_name": "Gladbach",
+      "slug": "borussia-monchengladbach"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "337",
+      "league": "eng.1",
+      "name": "Brentford",
+      "short_name": "Brentford",
+      "slug": "brentford"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "6997",
+      "league": "fra.1",
+      "name": "Brest",
+      "short_name": "Brest",
+      "slug": "brest"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "331",
+      "league": "eng.1",
+      "name": "Brighton & Hove Albion",
+      "short_name": "Brighton",
+      "slug": "brighton-hove-albion"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2925",
+      "league": "ita.1",
+      "name": "Cagliari",
+      "short_name": "Cagliari",
+      "slug": "cagliari"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "85",
+      "league": "esp.1",
+      "name": "Celta Vigo",
+      "short_name": "Celta Vigo",
+      "slug": "celta-vigo"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "363",
+      "league": "eng.1",
+      "name": "Chelsea",
+      "short_name": "Chelsea",
+      "slug": "chelsea"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2572",
+      "league": "ita.1",
+      "name": "Como",
+      "short_name": "Como",
+      "slug": "como"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "388",
+      "league": "eng.1",
+      "name": "Coventry City",
+      "short_name": "Coventry",
+      "slug": "coventry-city"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "384",
+      "league": "eng.1",
+      "name": "Crystal Palace",
+      "short_name": "C Palace",
+      "slug": "crystal-palace"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "90",
+      "league": "esp.1",
+      "name": "Deportivo La Coruña",
+      "short_name": "Deportivo",
+      "slug": "deportivo-la-coruna"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "125",
+      "league": "ger.1",
+      "name": "Eintracht Frankfurt",
+      "short_name": "Frankfurt",
+      "slug": "eintracht-frankfurt"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3751",
+      "league": "esp.1",
+      "name": "Elche",
+      "short_name": "Elche",
+      "slug": "elche"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "88",
+      "league": "esp.1",
+      "name": "Espanyol",
+      "short_name": "Espanyol",
+      "slug": "espanyol"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "368",
+      "league": "eng.1",
+      "name": "Everton",
+      "short_name": "Everton",
+      "slug": "everton"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3841",
+      "league": "ger.1",
+      "name": "FC Augsburg",
+      "short_name": "Augsburg",
+      "slug": "fc-augsburg"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "122",
+      "league": "ger.1",
+      "name": "FC Cologne",
+      "short_name": "Cologne",
+      "slug": "fc-cologne"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "109",
+      "league": "ita.1",
+      "name": "Fiorentina",
+      "short_name": "Fiorentina",
+      "slug": "fiorentina"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "4057",
+      "league": "ita.1",
+      "name": "Frosinone",
+      "short_name": "Frosinone",
+      "slug": "frosinone"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "370",
+      "league": "eng.1",
+      "name": "Fulham",
+      "short_name": "Fulham",
+      "slug": "fulham"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3263",
+      "league": "ita.1",
+      "name": "Genoa",
+      "short_name": "Genoa",
+      "slug": "genoa"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2922",
+      "league": "esp.1",
+      "name": "Getafe",
+      "short_name": "Getafe",
+      "slug": "getafe"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "127",
+      "league": "ger.1",
+      "name": "Hamburg SV",
+      "short_name": "Hamburg",
+      "slug": "hamburg-sv"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "306",
+      "league": "eng.1",
+      "name": "Hull City",
+      "short_name": "Hull",
+      "slug": "hull-city"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "110",
+      "league": "ita.1",
+      "name": "Internazionale",
+      "short_name": "Inter Milan",
+      "slug": "internazionale"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "373",
+      "league": "eng.1",
+      "name": "Ipswich Town",
+      "short_name": "Ipswich",
+      "slug": "ipswich-town"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "111",
+      "league": "ita.1",
+      "name": "Juventus",
+      "short_name": "Juventus",
+      "slug": "juventus"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "112",
+      "league": "ita.1",
+      "name": "Lazio",
+      "short_name": "Lazio",
+      "slug": "lazio"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3236",
+      "league": "fra.1",
+      "name": "Le Havre AC",
+      "short_name": "Le Havre AC",
+      "slug": "le-havre-ac"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2697",
+      "league": "fra.1",
+      "name": "Le Mans",
+      "short_name": "Le Mans",
+      "slug": "le-mans"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "113",
+      "league": "ita.1",
+      "name": "Lecce",
+      "short_name": "Lecce",
+      "slug": "lecce"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "357",
+      "league": "eng.1",
+      "name": "Leeds United",
+      "short_name": "Leeds",
+      "slug": "leeds-united"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "175",
+      "league": "fra.1",
+      "name": "Lens",
+      "short_name": "Lens",
+      "slug": "lens"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "1538",
+      "league": "esp.1",
+      "name": "Levante",
+      "short_name": "Levante",
+      "slug": "levante"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "166",
+      "league": "fra.1",
+      "name": "Lille",
+      "short_name": "Lille",
+      "slug": "lille"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "364",
+      "league": "eng.1",
+      "name": "Liverpool",
+      "short_name": "Liverpool",
+      "slug": "liverpool"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "273",
+      "league": "fra.1",
+      "name": "Lorient",
+      "short_name": "Lorient",
+      "slug": "lorient"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "167",
+      "league": "fra.1",
+      "name": "Lyon",
+      "short_name": "Lyon",
+      "slug": "lyon"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2950",
+      "league": "ger.1",
+      "name": "Mainz",
+      "short_name": "Mainz",
+      "slug": "mainz"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "99",
+      "league": "esp.1",
+      "name": "Málaga",
+      "short_name": "Málaga",
+      "slug": "malaga"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "382",
+      "league": "eng.1",
+      "name": "Manchester City",
+      "short_name": "Man City",
+      "slug": "manchester-city"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "360",
+      "league": "eng.1",
+      "name": "Manchester United",
+      "short_name": "Man United",
+      "slug": "manchester-united"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "176",
+      "league": "fra.1",
+      "name": "Marseille",
+      "short_name": "Marseille",
+      "slug": "marseille"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "4007",
+      "league": "ita.1",
+      "name": "Monza",
+      "short_name": "Monza",
+      "slug": "monza"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "114",
+      "league": "ita.1",
+      "name": "Napoli",
+      "short_name": "Napoli",
+      "slug": "napoli"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "361",
+      "league": "eng.1",
+      "name": "Newcastle United",
+      "short_name": "Newcastle",
+      "slug": "newcastle-united"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "2502",
+      "league": "fra.1",
+      "name": "Nice",
+      "short_name": "Nice",
+      "slug": "nice"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "393",
+      "league": "eng.1",
+      "name": "Nottingham Forest",
+      "short_name": "Nottm Forest",
+      "slug": "nottingham-forest"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "97",
+      "league": "esp.1",
+      "name": "Osasuna",
+      "short_name": "Osasuna",
+      "slug": "osasuna"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "6851",
+      "league": "fra.1",
+      "name": "Paris FC",
+      "short_name": "Paris FC",
+      "slug": "paris-fc"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "160",
+      "league": "fra.1",
+      "name": "Paris Saint-Germain",
+      "short_name": "PSG",
+      "slug": "paris-saint-germain"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "115",
+      "league": "ita.1",
+      "name": "Parma",
+      "short_name": "Parma",
+      "slug": "parma"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "87",
+      "league": "esp.1",
+      "name": "Racing Santander",
+      "short_name": "Racing",
+      "slug": "racing-santander"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "101",
+      "league": "esp.1",
+      "name": "Rayo Vallecano",
+      "short_name": "Rayo",
+      "slug": "rayo-vallecano"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "11420",
+      "league": "ger.1",
+      "name": "RB Leipzig",
+      "short_name": "RB Leipzig",
+      "slug": "rb-leipzig"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "244",
+      "league": "esp.1",
+      "name": "Real Betis",
+      "short_name": "Betis",
+      "slug": "real-betis"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "86",
+      "league": "esp.1",
+      "name": "Real Madrid",
+      "short_name": "Real Madrid",
+      "slug": "real-madrid"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "89",
+      "league": "esp.1",
+      "name": "Real Sociedad",
+      "short_name": "Real Sociedad",
+      "slug": "real-sociedad"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3997",
+      "league": "ita.1",
+      "name": "Sassuolo",
+      "short_name": "Sassuolo",
+      "slug": "sassuolo"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "126",
+      "league": "ger.1",
+      "name": "SC Freiburg",
+      "short_name": "Freiburg",
+      "slug": "sc-freiburg"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "3307",
+      "league": "ger.1",
+      "name": "SC Paderborn 07",
+      "short_name": "Paderborn",
+      "slug": "sc-paderborn-07"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "133",
+      "league": "ger.1",
+      "name": "Schalke 04",
+      "short_name": "Schalke",
+      "slug": "schalke-04"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "243",
+      "league": "esp.1",
+      "name": "Sevilla",
+      "short_name": "Sevilla",
+      "slug": "sevilla"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "169",
+      "league": "fra.1",
+      "name": "Stade Rennais",
+      "short_name": "Rennes",
+      "slug": "stade-rennais"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "180",
+      "league": "fra.1",
+      "name": "Strasbourg",
+      "short_name": "Strasbourg",
+      "slug": "strasbourg"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "366",
+      "league": "eng.1",
+      "name": "Sunderland",
+      "short_name": "Sunderland",
+      "slug": "sunderland"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "10388",
+      "league": "ger.1",
+      "name": "SV Elversberg",
+      "short_name": "Elversberg",
+      "slug": "sv-elversberg"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "239",
+      "league": "ita.1",
+      "name": "Torino",
+      "short_name": "Torino",
+      "slug": "torino"
+    },
+    {
+      "competitions": [
+        "eng.1",
+        "eng.fa",
+        "eng.league_cup",
+        "eng.charity",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "367",
+      "league": "eng.1",
+      "name": "Tottenham Hotspur",
+      "short_name": "Spurs",
+      "slug": "tottenham-hotspur"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "179",
+      "league": "fra.1",
+      "name": "Toulouse",
+      "short_name": "Toulouse",
+      "slug": "toulouse"
+    },
+    {
+      "competitions": [
+        "fra.1",
+        "fra.coupe_de_france",
+        "fra.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "170",
+      "league": "fra.1",
+      "name": "Troyes",
+      "short_name": "Troyes",
+      "slug": "troyes"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "7911",
+      "league": "ger.1",
+      "name": "TSG Hoffenheim",
+      "short_name": "Hoffenheim",
+      "slug": "tsg-hoffenheim"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "118",
+      "league": "ita.1",
+      "name": "Udinese",
+      "short_name": "Udinese",
+      "slug": "udinese"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "94",
+      "league": "esp.1",
+      "name": "Valencia",
+      "short_name": "Valencia",
+      "slug": "valencia"
+    },
+    {
+      "competitions": [
+        "ita.1",
+        "ita.coppa_italia",
+        "ita.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "17530",
+      "league": "ita.1",
+      "name": "Venezia",
+      "short_name": "Venezia",
+      "slug": "venezia"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "134",
+      "league": "ger.1",
+      "name": "VfB Stuttgart",
+      "short_name": "Stuttgart",
+      "slug": "vfb-stuttgart"
+    },
+    {
+      "competitions": [
+        "esp.1",
+        "esp.copa_del_rey",
+        "esp.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "102",
+      "league": "esp.1",
+      "name": "Villarreal",
+      "short_name": "Villarreal",
+      "slug": "villarreal"
+    },
+    {
+      "competitions": [
+        "ger.1",
+        "ger.dfb_pokal",
+        "ger.super_cup",
+        "uefa.champions",
+        "uefa.europa",
+        "uefa.europa.conf",
+        "uefa.super_cup"
+      ],
+      "id": "137",
+      "league": "ger.1",
+      "name": "Werder Bremen",
+      "short_name": "Bremen",
+      "slug": "werder-bremen"
+    }
+  ]
+}
